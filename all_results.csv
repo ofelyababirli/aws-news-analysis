@@ -1,0 +1,14 @@
+timestamp,title,source,source_language,original_chars,english_chars,sentiment,positive,negative,neutral,mixed
+2026-12-21T20:14:07+00:00,EN-1 AP,https://apnews.com/article/g20-trump-xi-putin-ai-doral-82bb74d00ac9029900fabd2302971d4e,en,7344,7344,NEUTRAL,0.0379,0.016,0.9061,0.0399
+2026-12-21T20:27:58+00:00,EN-1 AP,https://apnews.com/article/g20-trump-xi-putin-ai-doral-82bb74d00ac9029900fabd2302971d4e,en,7343,7343,NEUTRAL,0.0379,0.016,0.9061,0.0399
+2026-12-21T20:51:01+00:00,EN-2 NBC,https://www.nbcnews.com/politics/politics-news/g20-tipping-point-trump-world-stage-politics-desk-rcna615063,en,4978,4978,NEUTRAL,0.0269,0.0058,0.9655,0.0018
+2026-12-21T20:53:25+00:00,EN-3 CNN,https://edition.cnn.com/2026/12/15/politics/g20-news-conference-trump-takeaways,en,6409,6409,NEUTRAL,0.101,0.0003,0.898,0.0007
+2026-12-21T20:59:13+00:00,TR-1 CNN Turk,https://www.cnnturk.com/dunya/galeri/miamideki-g20de-neler-yasandi-gergin-anlar-espriler-trumpin-bazilarinizi-sevmiyorum-cikisi-3507709?page=1#google_vignette,tr,8191,8294,NEUTRAL,0.2586,0.0001,0.7411,0.0001
+2026-12-21T21:04:22+00:00,TR-2 NTV Turkiye,https://www.ntv.com.tr/dunya/liderler-g20-zirvesi-icin-miamide-masada-ticaret-ve-savaslar-var-1755514,tr,7330,7030,NEUTRAL,0.0184,0.0007,0.9806,0.0002
+2026-12-21T21:09:41+00:00,TR-3 Hurriyet Turkiye,https://www.hurriyet.com.tr/dunya/g20nin-yeni-donem-baskanligi-ingiltereye-gecti-43415741,tr,7029,6690,NEUTRAL,0.0027,0.0046,0.9921,0.0005
+2026-12-21T21:20:48+00:00,RU-2  MID Russia,https://mid.ru/en/foreign_policy/news/2175176/?lang=ru,ru,2039,2067,NEUTRAL,0.0093,0.001,0.9857,0.004
+2026-12-21T21:25:30+00:00,RU-3  BBC Russia,https://www.bbc.com/russian/articles/c6r7ggr8gzm9o,ru,4941,4969,NEUTRAL,0.0277,0.0014,0.9691,0.0018
+2026-12-21T21:39:59+00:00,FR-1 HuffPost France,https://www.huffingtonpost.fr/international/article/au-g20-de-donald-trump-la-guerre-en-ukraine-a-domine-les-debats-mais-pas-la-declaration-finale_374915.html,fr,4428,4134,NEUTRAL,0.0009,0.0033,0.9956,0.0002
+2026-12-21T21:44:35+00:00,FR-2 Euronews France,https://fr.euronews.com/2026/12/18/2026-entre-rapprochements-diplomatiques-et-ruptures-politiques-en-europe,fr,8682,7913,POSITIVE,0.4439,0.0124,0.3451,0.1986
+2026-12-21T21:50:08+00:00,FR-3 France Info,https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-a-miami-l-intelligence-artificielle-au-menu-des-discussions-mardi_8330367.html,fr,3302,3140,NEUTRAL,0.0067,0.0119,0.9783,0.0031
+2026-12-21T23:08:27+00:00,RU-1 Tass Russia ,https://tass.ru/mezhdunarodnaya-panorama/28422631,ru,4880,4936,NEUTRAL,0.0073,0.0028,0.9875,0.0024

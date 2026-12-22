@@ -194,7 +194,7 @@ def analyze_article(title: str, source: str, text: str):
 # ---------------------------------------------------------------------------
 # 6) USER INTERFACE
 # ---------------------------------------------------------------------------
-st.title("📰 How do different languages report the same story?")
+st.title("📰 How do different countries report the same G20 summit?")
 st.caption(
     "Paste a news article in any language → **Amazon Translate** turns it into English → "
     "**Amazon Comprehend** detects its sentiment → **Amazon S3** stores the result."
